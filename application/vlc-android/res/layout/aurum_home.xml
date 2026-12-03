@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AURUM TV home / Bibliotheque. Responsive: weights only, no fixed screen size. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/aurum_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/aurum_bg"
+    android:orientation="horizontal"
+    android:padding="14dp">
+
+    <!-- Sidebar -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="24"
+        android:background="@drawable/aurum_panel"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_weight="16"
+            android:adjustViewBounds="true"
+            android:contentDescription="AURUM TV"
+            android:src="@drawable/aurum_logo_full" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="VLC"
+            android:textColor="@color/aurum_gold_light"
+            android:textSize="13sp" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="84"
+            android:fillViewport="true">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <TextView android:id="@+id/aurum_nav_search" style="@style/AurumNavItem"
+                    android:drawableStart="@drawable/ic_search" android:text="@string/aurum_search" />
+                <TextView android:id="@+id/aurum_nav_home" style="@style/AurumNavItem"
+                    android:drawableStart="@drawable/ic_video" android:text="@string/aurum_home" />
+                <TextView android:id="@+id/aurum_nav_videos" style="@style/AurumNavItem"
+                    android:drawableStart="@drawable/ic_video" android:text="@string/aurum_videos" />
+                <TextView android:id="@+id/aurum_nav_audio" style="@style/AurumNavItem"
+                    android:drawableStart="@drawable/ic_menu_audio" android:text="@string/aurum_audio" />
+                <TextView android:id="@+id/aurum_nav_folders" style="@style/AurumNavItem"
+                    android:drawableStart="@drawable/ic_folder" android:text="@string/aurum_folders" />
+                <TextView android:id="@+id/aurum_nav_network" style="@style/AurumNavItem"
+                    android:drawableStart="@drawable/ic_more_stream" android:text="@string/aurum_network" />
+                <TextView android:id="@+id/aurum_nav_favorites" style="@style/AurumNavItem"
+                    android:drawableStart="@drawable/ic_star" android:text="@string/aurum_favorites" />
+                <TextView android:id="@+id/aurum_nav_settings" style="@style/AurumNavItem"
+                    android:drawableStart="@drawable/ic_settings" android:text="@string/aurum_settings" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+    <!-- Content -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="18dp"
+        android:layout_weight="76"
+        android:fillViewport="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/aurum_library"
+                        android:textColor="@color/aurum_text"
+                        android:textSize="34sp"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/aurum_library_sub"
+                        android:textColor="@color/aurum_gold_light"
+                        android:textSize="15sp" />
+                </LinearLayout>
+                <TextView android:id="@+id/aurum_filter_all" style="@style/AurumChip" android:text="@string/aurum_all" />
+                <TextView android:id="@+id/aurum_filter_films" style="@style/AurumChip"
+                    android:layout_marginStart="10dp" android:text="@string/aurum_films" />
+                <TextView android:id="@+id/aurum_filter_series" style="@style/AurumChip"
+                    android:layout_marginStart="10dp" android:text="@string/aurum_series" />
+                <TextView android:id="@+id/aurum_filter_music" style="@style/AurumChip"
+                    android:layout_marginStart="10dp" android:text="@string/aurum_music" />
+            </LinearLayout>
+
+            <!-- Featured card -->
+            <LinearLayout
+                android:id="@+id/aurum_featured"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/aurum_featured"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_horizontal"
+                android:minHeight="220dp"
+                android:orientation="vertical"
+                android:padding="16dp">
+                <ImageView
+                    android:id="@+id/aurum_featured_thumb"
+                    android:layout_width="match_parent"
+                    android:layout_height="180dp"
+                    android:contentDescription="AURUM TV"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/aurum_logo" />
+                <TextView
+                    android:id="@+id/aurum_featured_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:maxLines="2"
+                    android:textColor="@color/aurum_gold_light"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/aurum_featured_meta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:textColor="@color/aurum_text_dim"
+                    android:textSize="15sp" />
+                <TextView
+                    android:id="@+id/aurum_featured_resume"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/aurum_gold_button"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:minHeight="48dp"
+                    android:minWidth="220dp"
+                    android:paddingStart="22dp"
+                    android:paddingEnd="22dp"
+                    android:text="@string/aurum_resume"
+                    android:textColor="#08122D"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="@string/aurum_recent"
+                android:textColor="@color/aurum_text"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/aurum_recent_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="@string/aurum_audio_library"
+                android:textColor="@color/aurum_text"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/aurum_audio_summary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/aurum_card"
+                android:clickable="true"
+                android:drawableStart="@drawable/ic_menu_audio"
+                android:drawablePadding="12dp"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="56dp"
+                android:padding="16dp"
+                android:textColor="@color/aurum_gold_light"
+                android:textSize="17sp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

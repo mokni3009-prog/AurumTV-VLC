@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aurum_navy">#08122D</color>
+    <color name="aurum_navy_panel">#0D1B40</color>
+    <color name="aurum_navy_card">#14224E</color>
+    <color name="aurum_gold">#D4AF37</color>
+    <color name="aurum_gold_light">#FFE082</color>
+    <color name="aurum_text">#FFFFFF</color>
+    <color name="aurum_text_dim">#C7CEE6</color>
+</resources>

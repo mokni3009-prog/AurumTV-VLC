@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="aurum_library">Bibliothèque</string>
+    <string name="aurum_library_sub">VLC • AURUM TV • Bibliothèque</string>
+    <string name="aurum_search">Recherche</string>
+    <string name="aurum_home">Accueil</string>
+    <string name="aurum_videos">Vidéos</string>
+    <string name="aurum_audio">Audio</string>
+    <string name="aurum_folders">Dossiers</string>
+    <string name="aurum_network">Flux réseau</string>
+    <string name="aurum_favorites">Favoris</string>
+    <string name="aurum_settings">Paramètres</string>
+    <string name="aurum_all">Tous</string>
+    <string name="aurum_films">Films</string>
+    <string name="aurum_series">Séries</string>
+    <string name="aurum_music">Musique</string>
+    <string name="aurum_recent">Ajoutés récemment</string>
+    <string name="aurum_audio_library">Bibliothèque audio</string>
+    <string name="aurum_resume">▶  Reprendre</string>
+    <string name="aurum_empty">Aucun média trouvé sur cet appareil.\nOuvrez Vidéos ou Dossiers pour parcourir vos fichiers et flux.</string>
+    <string name="aurum_playlists">Listes de lecture</string>
+    <string name="aurum_navigation">NAVIGATION</string>
+    <string name="aurum_playback">Lecture</string>
+    <string name="aurum_subtitles">Sous-titres</string>
+    <string name="aurum_theme">Thème &amp; Apparence</string>
+    <string name="aurum_about">À propos</string>
+    <string name="aurum_shuffle">Lecture aléatoire</string>
+    <string name="aurum_repeat">Répéter la lecture</string>
+    <string name="aurum_autoplay">Lecture automatique du suivant</string>
+    <string name="aurum_films_favorites">★  Films — Favoris</string>
+    <string name="aurum_series_progress">Séries — En cours</string>
+    <string name="aurum_music_playlist">Musique — Playlist</string>
+</resources>

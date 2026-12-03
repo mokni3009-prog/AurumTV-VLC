@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Aurum" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/aurum_gold</item>
+        <item name="colorPrimaryDark">@color/aurum_navy</item>
+        <item name="colorAccent">@color/aurum_gold</item>
+        <item name="colorSecondary">@color/aurum_gold</item>
+        <item name="colorControlNormal">@color/aurum_text</item>
+        <item name="colorControlActivated">@color/aurum_gold</item>
+        <item name="colorControlHighlight">@color/aurum_gold</item>
+        <item name="android:windowBackground">@color/aurum_navy</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:textColorPrimary">@color/aurum_text</item>
+        <item name="android:textColorSecondary">@color/aurum_text_dim</item>
+    </style>
+    <style name="AurumNavItem">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:drawablePadding">12dp</item>
+        <item name="android:textColor">@color/aurum_text</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:background">@drawable/aurum_nav_item</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+    </style>
+    <style name="AurumChip">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:minWidth">96dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:textColor">@color/aurum_text</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:background">@drawable/aurum_chip</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+    </style>
+</resources>
